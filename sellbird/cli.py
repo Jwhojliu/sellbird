@@ -1536,6 +1536,9 @@ def main():
     desktop_cli.register_desktop_commands(subparsers)
     desktop_cli.register(subparsers)
 
+    from sellbird.recruiting_cli import register_recruiting_commands
+    register_recruiting_commands(subparsers)
+
     sub = subparsers.add_parser("import", help="Bring your own list in from a CSV (emails nobody)")
     sub.add_argument("file", help="A CSV with a header row; one column must be email")
     sub.add_argument("--no-check", action="store_true",
