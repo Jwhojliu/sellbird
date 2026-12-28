@@ -1,0 +1,58 @@
+# sellbird.nerdtalent.yaml — Repurposed Sellbird Config for Nerd Talent Recruiting
+# Copy to sellbird.local.yaml after running `sellbird install` on your Mac.
+# Covers all 12 target clients: Gimlet Labs, Normal Computing, EliseAI, David AI,
+# OpenAI, Anthropic, Together AI, Fireworks AI, Baseten, Modal, Tenstorrent, Tensordyne.
+
+persona:
+  name: "Jason Liu"
+  company: "Nerd Talent"
+  role: "Founder & Technical Recruiting Partner"
+  tone: "direct, peer-to-peer, technical, concise"
+
+product:
+  name: "Nerd Talent — Confidential AI, Inference, Silicon & Frontier Lab Search"
+  one_liner: "Direct, calibrated introductions to ML Compiler, Inference, Distributed Systems, GPU Kernel, Silicon, Research, Product, GTM, and FDE openings."
+  offer:
+    booking_url: "https://cal.com/nerdtalent/role-brief"
+
+icp:
+  titles:
+    - "ML Compiler Engineer"
+    - "Inference Systems Engineer"
+    - "Distributed Systems Engineer"
+    - "GPU Performance Engineer"
+    - "Network Engineer"
+    - "ASIC Architect"
+    - "RTL Design Engineer"
+    - "Research Scientist"
+    - "Applied AI Engineer"
+    - "Forward Deployed Engineer"
+    - "Product Manager"
+    - "Account Executive"
+  hiring_signals:
+    - "Compiler Engineer"
+    - "Inference"
+    - "Kernels"
+    - "Distributed Systems"
+    - "Network Engineer"
+    - "ASIC Architect"
+    - "RTL Design"
+    - "Silicon"
+    - "Research Scientist"
+    - "Forward Deployed Engineer"
+    - "Deployment Strategist"
+    - "Applied AI"
+
+channels:
+  email:
+    require_approval: true
+    daily_limit: 12
+    send_window:
+      start: "08:30"
+      end: "17:00"
+      weekdays_only: true
+
+writer:
+  site_facts: false
+  max_words: 65
+  prompt_file: "prompts/writer_recruiting.md"
